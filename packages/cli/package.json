@@ -54,7 +54,7 @@
     "chalk": "^5.6.2",
     "commander": "^12.1.0",
     "dotenv": "^17.2.2",
-    "drizzle-orm": "^0.33.0",
+    "drizzle-orm": "^0.45.2",
     "get-tsconfig": "^4.10.1",
     "jiti": "^2.6.0",
     "open": "^10.2.0",

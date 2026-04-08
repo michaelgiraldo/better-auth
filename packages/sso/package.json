@@ -51,7 +51,7 @@
   },
   "dependencies": {
     "@better-fetch/fetch": "catalog:",
-    "fast-xml-parser": "^5.2.5",
+    "fast-xml-parser": "^5.5.7",
     "jose": "^6.1.0",
     "oauth2-mock-server": "^7.2.1",
     "samlify": "^2.10.1",
